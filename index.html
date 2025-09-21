@@ -1,0 +1,37 @@
+<!-- html -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Texto 3D.js</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+
+  
+
+                                                <script>
+                                                  // Algunos navegadores bloquearán esto si no hubo interacción del usuario
+                                                    const p = document.getElementById('player');
+                                                      p.play().catch(() => {
+                                                          // Si falla, intenta iniciar silenciado y mostrar controles para que el usuario active el sonido
+                                                              p.muted = true;
+                                                                  p.play().catch(()=>{ /* ignorar */ });
+                                                                    });
+                                                                    </script>
+    
+          
+
+          <script>
+            window.addEventListener('click', function() {
+                document.getElementById("oculto").play();
+                  }, { once: true });
+                  </script>
+
+
+
+    <div class="info">Mueve el mouse para rotar</div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+</body>
+<script src="./js/script.js"></script>
+</html>
